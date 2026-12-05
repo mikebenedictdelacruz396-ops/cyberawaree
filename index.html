@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberAware | Online Safety, Phishing and Password Security Guide</title>
+<meta name="description" content="Learn how to stay safe online. CyberAware explains phishing, malware, scams and password security with real examples, a phishing lab, a password tester and a quiz.">
+<meta name="keywords" content="online safety, phishing, password security, internet scams, data privacy, cybersecurity awareness, digital safety">
+<meta name="author" content="Mike Benedict A. De La Cruz">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070a">
+<link rel="canonical" href="https://mikebenedictdelacruz396-ops.github.io/cyberaware/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CyberAware">
+<meta property="og:title" content="CyberAware | Online Safety, Phishing and Password Security Guide">
+<meta property="og:description" content="Real scam examples, a phishing lab, password tester and quiz to help students and everyday users stay safe online.">
+<meta property="og:url" content="https://mikebenedictdelacruz396-ops.github.io/cyberaware/">
+<meta property="og:image" content="https://mikebenedictdelacruz396-ops.github.io/cyberaware/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"CyberAware","url":"https://mikebenedictdelacruz396-ops.github.io/cyberaware/","description":"Cybersecurity awareness and digital safety learning hub.","inLanguage":"en"},
+{"@type":"EducationalOrganization","name":"CyberAware","url":"https://mikebenedictdelacruz396-ops.github.io/cyberaware/","logo":"https://mikebenedictdelacruz396-ops.github.io/cyberaware/favicon.svg"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is phishing?","acceptedAnswer":{"@type":"Answer","text":"Phishing is when attackers send fake emails, texts or websites that look trustworthy to trick you into giving away passwords, card numbers or personal data."}},
+{"@type":"Question","name":"How do I know if a link is safe?","acceptedAnswer":{"@type":"Answer","text":"Hover over the link to preview the real address, check the spelling of the domain, avoid shortened links from strangers, and type the official address yourself when unsure."}},
+{"@type":"Question","name":"What makes a strong password?","acceptedAnswer":{"@type":"Answer","text":"A strong password is long (12 or more characters), unique for every account and not based on names or birthdays. A passphrase of several random words plus a number and symbol works well."}},
+{"@type":"Question","name":"What is two-factor authentication?","acceptedAnswer":{"@type":"Answer","text":"Two-factor authentication (2FA) asks for a second proof, such as a code from an authenticator app, in addition to your password so a stolen password alone is not enough."}},
+{"@type":"Question","name":"What should I do if my account was hacked?","acceptedAnswer":{"@type":"Answer","text":"Disconnect the device, change your passwords from a clean device, enable 2FA, scan for malware, warn your contacts, contact your bank if money is involved and report the incident."}}
+]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="rain" aria-hidden="true"></canvas><div class="vig"></div><div class="scan"></div>
+
+<!-- PillNav -->
+<header class="pn">
+<div class="pn-wrap">
+<nav aria-label="Primary">
+<a href="#home" class="pn-logo" id="pnLogo" aria-label="CyberAware home">
+<svg id="pnShield" viewBox="0 0 24 24" fill="none" stroke="#ff2e4d" stroke-width="2" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#2bff88"/></svg>
+</a>
+<div class="pn-bar" id="pnBar"><ul id="pnList"></ul></div>
+<button class="pn-burger" id="pnBurger" aria-label="Toggle menu" aria-expanded="false" aria-controls="pnMob">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="bgPath" d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</nav>
+<div class="pn-mob" id="pnMob"><ul id="pnMobList"></ul></div>
+</div>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+<div>
+<span class="idx">// CYBERSECURITY AWARENESS HUB</span>
+<h1>Your data is the target.<br>Be the <span class="glitch" data-t="firewall.">firewall.</span></h1>
+<p class="lead">Every day, people lose accounts, money and identities to tricks anyone can learn to spot. CyberAware teaches students, teachers and everyday users how online threats work through real scam examples, a phishing lab, a password tester and a quiz.</p>
+<div class="btns"><a href="#threats" class="btn">START TRAINING</a><a href="#examples" class="btn alt">SEE REAL SCAM EXAMPLES</a></div>
+</div>
+<div class="term"><div class="tb"><i></i><i></i><i></i>&nbsp; cyberaware@user:~ scan</div><pre id="term" aria-label="Animated example of a security scan"></pre></div>
+<div class="stats">
+<div><b data-n="5">0</b><span>Threat types explained</span></div>
+<div><b data-n="6">0</b><span>Real scam examples</span></div>
+<div><b data-n="10">0</b><span>Security habits to score</span></div>
+<div><b data-n="20">0</b><span>Glossary terms</span></div>
+</div>
+</section>
+
+<section id="threats">
+<div class="sh reveal"><span class="idx">// 01 CYBER THREATS</span><h2>Know the <span class="hl">attackers' playbook</span></h2><p>Choose a threat to see what it is, how it works, a real-world example, the warning signs and how to defend yourself.</p></div>
+<div class="reveal"><div class="tabs" id="tt" role="tablist" aria-label="Threat types"></div><div class="panel" id="tp" aria-live="polite"></div></div>
+</section>
+
+<section id="examples">
+<div class="sh reveal"><span class="idx">// 02 REAL SCAM EXAMPLES</span><h2>What scams <span class="hl">actually look like</span></h2><p>Six common scams recreated as safe illustrations (no real brands or numbers). Study the red flags so you recognize them instantly.</p></div>
+<div class="gal reveal">
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a fake parcel delivery text message asking for a small fee"><rect width="320" height="200" fill="#0b0f14"/><rect x="92" y="8" width="136" height="186" rx="18" fill="#141b23" stroke="#2a3542"/><rect x="104" y="30" width="112" height="84" rx="8" fill="#1d2833"/><g font-family="monospace" font-size="7.5"><text x="110" y="44" fill="#8a96a6">+63 9•• ••• 4821</text><text x="110" y="60" fill="#e8edf3">Your parcel is on hold.</text><text x="110" y="72" fill="#e8edf3">Pay a P25 fee to release it:</text><text x="110" y="88" fill="#ff2e4d" text-decoration="underline">bit.ly/3xYzQ-pay</text><text x="110" y="104" fill="#ffb020">Expires in 2 hours!</text></g><g fill="#ff2e4d"><circle cx="228" cy="48" r="8"/><circle cx="228" cy="86" r="8"/><circle cx="228" cy="104" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="225.5" y="51">1</text><text x="225.5" y="89">2</text><text x="225.5" y="107">3</text></g></svg>
+<img src="images/scam-parcel-sms.jpg" alt="Fake parcel delivery text message example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">SMS PHISHING (SMISHING)</span><h3>Fake parcel fee text</h3>
+<ul class="flags"><li>Unknown number and no tracking code</li><li>Shortened link hides the real site</li><li>Artificial deadline to rush you</li></ul>
+<p class="do"><b>Do:</b> ignore it, check the courier's official app, and block the number.</p></article>
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a fake bank login page with a suspicious web address"><rect width="320" height="200" fill="#0b0f14"/><rect x="24" y="16" width="272" height="170" rx="8" fill="#e9edf2"/><rect x="24" y="16" width="272" height="24" rx="8" fill="#cfd6df"/><rect x="60" y="21" width="200" height="14" rx="7" fill="#fff"/><text x="68" y="31" font-family="monospace" font-size="8" fill="#ff2e4d">http://bankph-secure-login.xyz</text><rect x="40" y="56" width="240" height="14" fill="#1a3a8a"/><text x="48" y="66" font-family="sans-serif" font-size="8" fill="#fff">BankPH Online - Verify your account</text><rect x="70" y="84" width="180" height="16" rx="3" fill="#fff" stroke="#b6c0cc"/><text x="78" y="95" font-family="sans-serif" font-size="8" fill="#778">Username</text><rect x="70" y="108" width="180" height="16" rx="3" fill="#fff" stroke="#b6c0cc"/><text x="78" y="119" font-family="sans-serif" font-size="8" fill="#778">Password + ATM PIN + OTP</text><rect x="110" y="136" width="100" height="20" rx="3" fill="#0a66ff"/><text x="132" y="150" font-family="sans-serif" font-size="9" fill="#fff">LOG IN</text><g fill="#ff2e4d"><circle cx="270" cy="28" r="8"/><circle cx="262" cy="116" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="267.5" y="31">1</text><text x="259.5" y="119">2</text></g></svg>
+<img src="images/scam-fake-login.jpg" alt="Fake bank login page example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">PHISHING WEBSITE</span><h3>Fake bank login page</h3>
+<ul class="flags"><li>No padlock, odd domain ending (.xyz)</li><li>Asks for PIN and OTP, which banks never ask for</li><li>Reached through a message link</li></ul>
+<p class="do"><b>Do:</b> close the tab and open your bank's official app or typed address.</p></article>
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a poster with a suspicious QR code promising a free prize"><rect width="320" height="200" fill="#0b0f14"/><rect x="70" y="10" width="180" height="180" rx="6" fill="#f4f6f8"/><text x="160" y="34" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#ff2e4d">SCAN TO WIN!</text><text x="160" y="48" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#333">Free gadget for the first 100 scanners</text><g fill="#111"><rect x="120" y="60" width="80" height="80"/></g><g fill="#f4f6f8"><rect x="126" y="66" width="22" height="22"/><rect x="172" y="66" width="22" height="22"/><rect x="126" y="112" width="22" height="22"/><rect x="154" y="96" width="8" height="8"/><rect x="170" y="108" width="12" height="8"/><rect x="152" y="120" width="10" height="14"/><rect x="186" y="122" width="8" height="12"/></g><g fill="#111"><rect x="132" y="72" width="10" height="10"/><rect x="178" y="72" width="10" height="10"/><rect x="132" y="118" width="10" height="10"/></g><text x="160" y="162" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#555">Sticker pasted over the original poster</text><g fill="#ff2e4d"><circle cx="236" cy="30" r="8"/><circle cx="236" cy="160" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="233.5" y="33">1</text><text x="233.5" y="163">2</text></g></svg>
+<img src="images/scam-qr-poster.jpg" alt="Suspicious QR code poster example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">QR PHISHING (QUISHING)</span><h3>The "free prize" QR sticker</h3>
+<ul class="flags"><li>Sticker placed over an existing poster</li><li>Too-good-to-be-true reward</li><li>QR codes hide the destination address</li></ul>
+<p class="do"><b>Do:</b> only scan QR codes from trusted sources and read the link preview before opening.</p></article>
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a chat where a stranger offers a high paying online job but asks for a training fee"><rect width="320" height="200" fill="#0b0f14"/><rect x="50" y="10" width="220" height="180" rx="12" fill="#141b23" stroke="#2a3542"/><rect x="62" y="24" width="150" height="34" rx="10" fill="#1d2833"/><text x="70" y="38" font-family="sans-serif" font-size="8" fill="#e8edf3">Hi! Earn P5,000 per day</text><text x="70" y="50" font-family="sans-serif" font-size="8" fill="#e8edf3">working from your phone!</text><rect x="62" y="68" width="150" height="34" rx="10" fill="#1d2833"/><text x="70" y="82" font-family="sans-serif" font-size="8" fill="#e8edf3">No experience needed. Pay a</text><text x="70" y="94" font-family="sans-serif" font-size="8" fill="#ff2e4d">P500 training fee to start.</text><rect x="120" y="116" width="140" height="26" rx="10" fill="#0a66ff"/><text x="130" y="132" font-family="sans-serif" font-size="8" fill="#fff">Is this legit?</text><rect x="62" y="152" width="150" height="26" rx="10" fill="#1d2833"/><text x="70" y="168" font-family="sans-serif" font-size="8" fill="#ffb020">100% legit! Slots almost full!</text><g fill="#ff2e4d"><circle cx="224" cy="30" r="8"/><circle cx="224" cy="86" r="8"/><circle cx="224" cy="164" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="221.5" y="33">1</text><text x="221.5" y="89">2</text><text x="221.5" y="167">3</text></g></svg>
+<img src="images/scam-job-offer.jpg" alt="Fake online job offer chat example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">JOB SCAM</span><h3>Easy money job offer</h3>
+<ul class="flags"><li>Unrealistic pay for no experience</li><li>You must pay before you earn</li><li>Pressure: "slots almost full"</li></ul>
+<p class="do"><b>Do:</b> verify the company independently. Real employers never charge to hire you.</p></article>
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a pop-up claiming the visitor won a phone prize"><rect width="320" height="200" fill="#0b0f14"/><rect x="40" y="14" width="240" height="172" rx="8" fill="#1d2833"/><rect x="60" y="30" width="200" height="140" rx="8" fill="#fff"/><rect x="240" y="34" width="16" height="16" rx="3" fill="#ccd"/><text x="248" y="46" font-family="sans-serif" font-size="11" fill="#999">x</text><text x="160" y="62" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#e11d48">CONGRATULATIONS!</text><text x="160" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#222">You are today's 1,000,000th visitor!</text><rect x="130" y="90" width="60" height="38" rx="6" fill="#222"/><rect x="136" y="96" width="48" height="24" fill="#4aa8ff"/><rect x="100" y="138" width="120" height="22" rx="4" fill="#16a34a"/><text x="160" y="153" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="10" fill="#fff">CLAIM NOW (2:59)</text><g fill="#ff2e4d"><circle cx="268" cy="30" r="8"/><circle cx="72" cy="80" r="8"/><circle cx="232" cy="150" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="265.5" y="33">1</text><text x="69.5" y="83">2</text><text x="229.5" y="153">3</text></g></svg>
+<img src="images/scam-prize-popup.jpg" alt="Fake prize pop-up example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">POP-UP SCAM</span><h3>"You won!" pop-up</h3>
+<ul class="flags"><li>You never entered any contest</li><li>Countdown timer creates panic</li><li>Claiming leads to payment or data forms</li></ul>
+<p class="do"><b>Do:</b> close the tab (not the pop-up buttons) and never enter personal data.</p></article>
+
+<article class="hud"><div class="shot">
+<svg viewBox="0 0 320 200" role="img" aria-label="Illustration of a fake online store listing a phone at an unrealistic discount"><rect width="320" height="200" fill="#0b0f14"/><rect x="40" y="12" width="240" height="176" rx="8" fill="#f4f6f8"/><rect x="56" y="28" width="90" height="100" rx="6" fill="#dde3ea"/><rect x="82" y="46" width="38" height="64" rx="6" fill="#222"/><rect x="86" y="52" width="30" height="48" fill="#4aa8ff"/><text x="158" y="42" font-family="sans-serif" font-weight="bold" font-size="10" fill="#222">Flagship Phone 256GB</text><text x="158" y="64" font-family="sans-serif" font-weight="bold" font-size="18" fill="#e11d48">P999</text><text x="158" y="76" font-family="sans-serif" font-size="9" fill="#888" text-decoration="line-through">P45,999</text><text x="158" y="92" font-family="sans-serif" font-size="9" fill="#b45309">-98% | Only 2 left!</text><text x="158" y="108" font-family="sans-serif" font-size="8" fill="#444">Pay by direct e-wallet transfer only</text><rect x="158" y="118" width="100" height="22" rx="4" fill="#f97316"/><text x="208" y="133" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="9" fill="#fff">BUY NOW</text><text x="56" y="150" font-family="sans-serif" font-size="8" fill="#555">Seller joined: 2 days ago | No reviews</text><g fill="#ff2e4d"><circle cx="268" cy="64" r="8"/><circle cx="268" cy="104" r="8"/><circle cx="130" cy="146" r="8"/></g><g font-family="monospace" font-size="9" font-weight="bold" fill="#fff"><text x="265.5" y="67">1</text><text x="265.5" y="107">2</text><text x="127.5" y="149">3</text></g></svg>
+<img src="images/scam-fake-shop.jpg" alt="Fake online shop listing example" width="640" height="400" loading="lazy" onerror="this.remove()"></div>
+<span class="tagx">ONLINE SHOPPING SCAM</span><h3>Impossible discount listing</h3>
+<ul class="flags"><li>98% off a premium product</li><li>Direct transfer only, no buyer protection</li><li>Brand-new seller with no reviews</li></ul>
+<p class="do"><b>Do:</b> buy from trusted stores and use payment methods with buyer protection.</p></article>
+</div>
+</section>
+
+<section id="phish">
+<div class="sh reveal"><span class="idx">// 03 PHISH LAB</span><h2>Spot the <span class="hl">phishing email</span></h2><p>This fake email hides 6 red flags. Click every suspicious part (dashed underline) to inspect it.</p></div>
+<div class="lab reveal">
+<div class="mail">
+<div class="mh"><b>From:</b> <span class="flag" data-i="0" tabindex="0">PayPal Support &lt;security@paypa1-helpdesk.com&gt;</span><br><b>Subject:</b> <span class="flag" data-i="1" tabindex="0">URGENT!!! Your account will be CLOSED in 24 hours</span></div>
+<div class="mb"><p><span class="flag" data-i="2" tabindex="0">Dear Customer,</span></p><br>
+<p>We noticed unusual activity. <span class="flag" data-i="3" tabindex="0">Kindly verify you account immediatly or you will lose all funds permanently.</span></p>
+<a class="go flag" data-i="4" tabindex="0" title="http://192.168.44.12/login-verify.php">Verify My Account</a>
+<p>See the attached form for details:<br>📎 <span class="flag" data-i="5" tabindex="0">account_details.pdf.exe</span></p><br><p>Thank you,<br>Security Team</p></div>
+</div>
+<div class="hud"><span class="idx">FLAGS FOUND</span><div class="cnt"><span id="fc">0</span> / 6</div><div class="log" id="flog" aria-live="polite"><div>Click a dashed item in the email to begin your analysis.</div></div></div>
+</div>
+</section>
+
+<section id="guides">
+<div class="sh reveal"><span class="idx">// 04 DIGITAL SAFETY GUIDES</span><h2>Build habits that <span class="hl">stop attacks</span></h2><p>Four areas that cover most everyday risks, plus tools to practice.</p></div>
+<div class="g4 reveal">
+<div class="hud"><div class="n">01</div><h3>Safe Browsing</h3><p>Most infections begin with a careless click or download.</p><ul><li>Check for HTTPS and the correct spelling of the domain</li><li>Download apps only from official stores</li><li>Update your browser and operating system</li><li>Avoid banking on public Wi-Fi</li></ul></div>
+<div class="hud"><div class="n">02</div><h3>Data Privacy</h3><p>The less you share, the less can be stolen or abused.</p><ul><li>Keep your address, ID numbers and birthday private</li><li>Review app permissions regularly</li><li>Set social media profiles to friends only</li><li>Think before posting photos with school or home details</li></ul></div>
+<div class="hud"><div class="n">03</div><h3>Account Protection</h3><p>Your accounts are the keys to your digital life.</p><ul><li>Use a unique password for every account</li><li>Turn on two-factor authentication (2FA)</li><li>Use a password manager</li><li>Log out of shared computers</li></ul></div>
+<div class="hud"><div class="n">04</div><h3>Suspicious Links</h3><p>A link can look friendly while pointing somewhere dangerous.</p><ul><li>Hover to preview the real URL</li><li>Be careful with shortened links</li><li>Don't trust urgent or "free prize" messages</li><li>When unsure, type the official address yourself</li></ul></div>
+</div>
+
+<div class="g3 reveal" style="margin-top:16px">
+<div class="hud"><span class="idx">LINK CHECKER</span><h3>Does this link look suspicious?</h3><p>Paste a web address. It checks for common warning signs only; no site is contacted.</p>
+<div class="lc"><input type="text" id="lu" placeholder="http://paypa1-secure-login.xyz" aria-label="Web address to check" autocomplete="off"><div class="res" id="lr" aria-live="polite"></div></div>
+<table class="urls"><caption class="idx" style="text-align:left;margin-top:16px">REAL VS FAKE EXAMPLES</caption>
+<tr><td class="v">paypal.com</td><td class="x">paypa1.com</td></tr>
+<tr><td class="v">facebook.com</td><td class="x">facebook.com.login-help.xyz</td></tr>
+<tr><td class="v">google.com</td><td class="x">g00gle.com</td></tr>
+<tr><td class="v">youtube.com</td><td class="x">youtube.com@192.168.1.5</td></tr></table></div>
+<div class="hud" style="grid-column:span 2"><span class="idx">SECURITY SCORE · tick every habit you already practice</span>
+<div class="score"><div class="ring"><svg width="220" height="220" aria-hidden="true"><circle class="bg" cx="110" cy="110" r="90"/><circle class="fg" id="rg" cx="110" cy="110" r="90"/></svg><div><b id="sv">0%</b><span id="sl">EXPOSED</span></div></div>
+<div class="chk" id="chk"></div></div></div>
+</div>
+</section>
+
+<section id="password">
+<div class="sh reveal"><span class="idx">// 05 PASSWORD SECURITY</span><h2>How long would it take to <span class="hl">crack yours?</span></h2><p>Length beats complexity. This tool runs only in your browser, so nothing is sent or stored. Do not type a password you currently use.</p></div>
+<div class="g3 reveal">
+<div class="hud"><input type="password" id="pw" placeholder="type a test password..." autocomplete="off" aria-label="Test password">
+<div class="meter" id="mt"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="ct" id="ctime">-</div><p id="cv">Estimated time for a fast offline attack (10 billion guesses/second).</p>
+<div class="rules" id="rules"></div></div>
+<div class="hud"><h3>Passphrase generator</h3><p>Four random words plus a number and symbol is long, memorable and strong.</p>
+<div class="gen"><input type="text" id="gp" readonly aria-label="Generated passphrase"><button class="btn" id="gb" type="button">GENERATE</button></div>
+<h3 style="margin-top:24px">Password rules that work</h3>
+<ul><li>12+ characters, longer is better</li><li>Never reuse a password across sites</li><li>Avoid names, birthdays and keyboard patterns</li><li>Store them in a password manager</li><li>Add 2FA wherever possible</li></ul></div>
+</div>
+</section>
+
+<section id="attack">
+<div class="sh reveal"><span class="idx">// 06 ANATOMY OF AN ATTACK</span><h2>How a typical <span class="hl">scam unfolds</span></h2><p>Understanding the stages helps you stop it early.</p></div>
+<div class="tl reveal">
+<div class="hud"><span class="dot"></span><h3>1. Research</h3><p>Attackers collect public info from social media: your name, school, friends, hobbies.</p></div>
+<div class="hud"><span class="dot"></span><h3>2. Bait</h3><p>A convincing message, fake offer or login page is sent to you.</p></div>
+<div class="hud"><span class="dot"></span><h3>3. Hook</h3><p>You click, download or reply. Pressure and urgency are used to rush you.</p></div>
+<div class="hud"><span class="dot"></span><h3>4. Breach</h3><p>Passwords are stolen or malware is installed, often silently.</p></div>
+<div class="hud"><span class="dot"></span><h3>5. Damage</h3><p>Accounts are taken over, money is lost or your identity is misused.</p></div>
+</div>
+<div class="g4 reveal" style="margin-top:28px" id="myths"></div>
+</section>
+
+<section id="response">
+<div class="sh reveal"><span class="idx">// 07 INCIDENT RESPONSE</span><h2>Think you got hacked? <span class="hl">Do this now.</span></h2><p>Quick action limits the damage.</p></div>
+<div class="g3 reveal">
+<div class="hud"><div class="n">1</div><h3>Disconnect</h3><p>Turn off Wi-Fi or unplug the device so attackers lose access and malware cannot spread.</p></div>
+<div class="hud"><div class="n">2</div><h3>Change passwords</h3><p>Use a different, clean device. Start with email and banking, then enable 2FA.</p></div>
+<div class="hud"><div class="n">3</div><h3>Scan the device</h3><p>Run a full antivirus scan and remove unknown apps or browser extensions.</p></div>
+<div class="hud"><div class="n">4</div><h3>Alert your contacts</h3><p>Warn friends and family if your account sent suspicious messages.</p></div>
+<div class="hud"><div class="n">5</div><h3>Contact your bank</h3><p>If money or card details were involved, call your bank or e-wallet provider right away.</p></div>
+<div class="hud"><div class="n">6</div><h3>Report it</h3><p>Report to the platform and to local authorities or your school's IT office. Keep screenshots as evidence.</p></div>
+</div>
+</section>
+
+<section id="quiz">
+<div class="sh reveal"><span class="idx">// 08 CYBERSECURITY QUIZ</span><h2>Test your <span class="hl">cyber IQ</span></h2><p>Eight questions with explanations. Your score appears at the end.</p></div>
+<div class="hud reveal" id="qb" style="max-width:780px"></div>
+</section>
+
+<section id="news">
+<div class="sh reveal"><span class="idx">// 09 SECURITY NEWS AND UPDATES</span><h2>Threat <span class="hl">briefings</span></h2><p>Ongoing trends that affect everyday internet users.</p></div>
+<div class="g3 reveal">
+<div class="hud nw"><small>SCAMS · ONGOING</small><h3>Fake delivery and parcel texts</h3><p>Messages claim a package is stuck and ask for a small "fee" through a fake link. Real couriers don't demand payment through random links.</p></div>
+<div class="hud nw"><small>PHISHING · ONGOING</small><h3>QR code scams</h3><p>Fake QR codes on posters or messages lead to malicious login pages. Scan only codes from trusted sources.</p></div>
+<div class="hud nw"><small>ACCOUNTS · ADVISORY</small><h3>Passkeys and 2FA adoption</h3><p>More platforms now support passkeys and authenticator apps that replace weak passwords and SMS codes.</p></div>
+<div class="hud nw"><small>AI · TREND</small><h3>AI-written scams</h3><p>Scam messages are getting cleaner and more convincing. Verify requests through a second channel, especially for money.</p></div>
+<div class="hud nw"><small>PRIVACY · ADVISORY</small><h3>Oversharing and identity theft</h3><p>Birthdays, school IDs and boarding passes posted online can help criminals impersonate you.</p></div>
+<div class="hud nw"><small>MALWARE · ADVISORY</small><h3>Cracked apps carry hidden malware</h3><p>Pirated software and fake "mod" apps are a common way to spread spyware and ransomware.</p></div>
+</div>
+</section>
+
+<section id="glossary">
+<div class="sh reveal"><span class="idx">// 10 CYBERSECURITY GLOSSARY</span><h2>Decode the <span class="hl">jargon</span></h2><p>Search for any term below.</p></div>
+<div class="reveal" style="max-width:520px"><input type="search" id="gs" placeholder="search: phishing, VPN, 2FA..." aria-label="Search glossary"></div>
+<div class="gl" id="gl"></div>
+</section>
+
+<section id="faq">
+<div class="sh reveal"><span class="idx">// 11 FREQUENTLY ASKED QUESTIONS</span><h2>Quick <span class="hl">answers</span></h2></div>
+<div class="reveal" style="max-width:860px">
+<details><summary>What is phishing?</summary><p>Phishing is when attackers send fake emails, texts or websites that look trustworthy to trick you into giving away passwords, card numbers or personal data.</p></details>
+<details><summary>How do I know if a link is safe?</summary><p>Hover over the link to preview the real address, check the spelling of the domain, avoid shortened links from strangers, and type the official address yourself when unsure.</p></details>
+<details><summary>What makes a strong password?</summary><p>A strong password is long (12 or more characters), unique for every account and not based on names or birthdays. A passphrase of several random words plus a number and symbol works well.</p></details>
+<details><summary>What is two-factor authentication?</summary><p>Two-factor authentication (2FA) asks for a second proof, such as a code from an authenticator app, in addition to your password so a stolen password alone is not enough.</p></details>
+<details><summary>What should I do if my account was hacked?</summary><p>Disconnect the device, change your passwords from a clean device, enable 2FA, scan for malware, warn your contacts, contact your bank if money is involved and report the incident.</p></details>
+</div>
+</section>
+
+<section id="about">
+<div class="sh reveal"><span class="idx">// 12 ABOUT US</span><h2>Why <span class="hl">CyberAware</span> exists</h2><p>Many people use the internet for communication, school, shopping and entertainment without knowing the dangers: phishing, scams, viruses, hacking and stolen personal information. CyberAware offers simple, useful information so that students, teachers and ordinary users can protect themselves and use the internet responsibly.</p></div>
+<div class="g3 reveal">
+<div class="hud"><h3>Purpose</h3><p>Educate people about cybersecurity through articles, safety tips, scam examples and interactive activities.</p></div>
+<div class="hud"><h3>Target users</h3><p>Students, teachers and everyday internet users who want to learn more about online safety.</p></div>
+<div class="hud"><h3>Field</h3><p>Information Technology, specifically cybersecurity education and digital safety.</p></div>
+</div>
+</section>
+</main>
+
+<footer>
+<a href="#home" class="logo">Cyber<em>Aware</em></a>
+<div class="big" aria-hidden="true">STAY AWARE</div>
+<small>&copy; 2026 CYBERAWARE · BSIT 4-B · MIKE BENEDICT A. DE LA CRUZ</small>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

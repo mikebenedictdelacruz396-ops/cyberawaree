@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikebenedictdelacruz396-ops.github.io/cyberaware/sitemap.xml
