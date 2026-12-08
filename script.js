@@ -169,3 +169,12 @@ const G=[['Phishing','Tricking people into giving private data through fake mess
 function dg(){const k=$('#gs').value.trim().toLowerCase();const r=G.filter(g=>(g[0]+g[1]).toLowerCase().includes(k));
 $('#gl').innerHTML=r.length?r.map(g=>`<div><b>${g[0]}</b><p>${g[1]}</p></div>`).join(''):'<p style="color:var(--mute)">No matching term found.</p>'}
 $('#gs').oninput=dg;dg();
+
+/* ===================== visitor counter + live clock ===================== */
+/* 1) Sign up free at goatcounter.com, 2) replace YOUR-CODE below AND in index.html with your GoatCounter code */
+const GC_CODE='YOUR-CODE';
+if(GC_CODE!=='YOUR-CODE'){
+  fetch('https://'+GC_CODE+'.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{$('#vc').textContent=d.count}).catch(()=>{});
+}
+function tick(){$('#lt').textContent=new Date().toLocaleTimeString()}
+tick();setInterval(tick,1000);
