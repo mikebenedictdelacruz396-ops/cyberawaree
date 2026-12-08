@@ -180,4 +180,8 @@ footer{position:relative;z-index:10;margin-top:100px;border-top:1px solid var(--
 footer .logo{font:700 1.3rem 'Space Grotesk';display:inline-block}footer .logo em{color:var(--red);font-style:normal}
 footer .big{font:700 13vw/1 'Space Grotesk';color:transparent;-webkit-text-stroke:1px rgba(255,46,77,.35);margin:20px 0;user-select:none}
 footer small{font:.68rem 'JetBrains Mono',monospace;color:#6b7785;letter-spacing:.1em}
+.live{display:inline-flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;margin:6px 0 22px;padding:12px 22px;border:1px solid var(--line);background:var(--panel);font:.78rem 'JetBrains Mono',monospace;color:var(--mute)}
+.live b{color:var(--txt)}.live .gn{color:var(--green)}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(43,255,136,.6);animation:pl 1.6s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#rain{display:none}}
