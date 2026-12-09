@@ -6,7 +6,7 @@ const NAV=[
  {l:'Threats',h:'#threats'},{l:'Examples',h:'#examples'},{l:'Phish Lab',h:'#phish'},{l:'Guides',h:'#guides'},
  {l:'Password',h:'#password'},{l:'Quiz',h:'#quiz'},{l:'Glossary',h:'#glossary'},{l:'About',h:'#about'}
 ];
-const NAV_MOB=NAV.concat([{l:'News',h:'#news'},{l:'FAQ',h:'#faq'}]);
+const NAV_MOB=NAV.concat([{l:'News',h:'#news'},{l:'FAQ',h:'#faq'},{l:'Resources',h:'#resources'}]);
 const EASE='power3.out';
 $('#pnList').innerHTML=NAV.map(n=>`<li><a class="pill" href="${n.h}"><span class="circle" aria-hidden="true"></span><span class="ls"><span class="l1">${n.l}</span><span class="l2" aria-hidden="true">${n.l}</span></span></a></li>`).join('');
 $('#pnMobList').innerHTML=NAV_MOB.map(n=>`<li><a href="${n.h}">${n.l}</a></li>`).join('');
