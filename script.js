@@ -11,8 +11,10 @@ const EASE='power3.out';
 $('#pnList').innerHTML=NAV.map(n=>`<li><a class="pill" href="${n.h}"><span class="circle" aria-hidden="true"></span><span class="ls"><span class="l1">${n.l}</span><span class="l2" aria-hidden="true">${n.l}</span></span></a></li>`).join('');
 $('#pnMobList').innerHTML=NAV_MOB.map(n=>`<li><a href="${n.h}">${n.l}</a></li>`).join('');
 
+let navReady=false;
 function initPillNav(){
-  if(!hasGsap())return;
+  if(navReady||!hasGsap())return;
+  navReady=true;
   document.documentElement.classList.add('gs');
   const pills=[...document.querySelectorAll('.pill')],tls=[],tw=[];
   function layout(){
@@ -107,11 +109,11 @@ const SH=['bit.ly','tinyurl.com','t.co','goo.gl','ow.ly','is.gd','cutt.ly','rb.g
 $('#lu').addEventListener('input',e=>{
   const v=e.target.value.trim(),r=$('#lr');if(!v){r.innerHTML='';return}
   let u;try{u=new URL(/^[a-z]+:\/\//i.test(v)?v:'https://'+v)}catch(_){r.innerHTML='<div class="r">Not a valid web address yet.</div>';return}
-  const host=u.hostname.toLowerCase(),f=[];
+  const host=u.hostname.toLowerCase(),bare=host.replace(/^www\./,''),f=[];
   if(u.protocol==='http:')f.push('Uses http:// (not encrypted). Real login pages use https://');
   if(/^\d{1,3}(\.\d{1,3}){3}$/.test(host))f.push('Uses a raw IP address instead of a real website name');
   if(v.includes('@'))f.push('Contains "@", which can hide the real destination');
-  if(SH.includes(host))f.push('Shortened link: the real destination is hidden');
+  if(SH.includes(bare))f.push('Shortened link: the real destination is hidden');
   if(host.split('.').some(p=>/[a-z]/.test(p)&&/\d/.test(p)))f.push('Mixes letters and numbers (e.g. paypa1, g00gle), a common lookalike trick');
   if((host.match(/-/g)||[]).length>=2||/(secure|login|verify|update|account|support)/.test(host)&&host.split('.').length>2)f.push('Suspicious keywords or many hyphens/subdomains in the domain');
   if(BT.includes(host.split('.').pop()))f.push('Domain ending ".'+host.split('.').pop()+'" is often used for throwaway scam sites');
@@ -129,8 +131,9 @@ document.querySelectorAll('#chk input').forEach(i=>i.onchange=sc);
 const R=[['12+ characters',p=>p.length>=12],['Uppercase',p=>/[A-Z]/.test(p)],['Lowercase',p=>/[a-z]/.test(p)],['Number',p=>/\d/.test(p)],['Symbol',p=>/[^A-Za-z0-9]/.test(p)],['Not common',p=>!!p&&!/^(password|123456|qwerty|admin|letmein|iloveyou|12345678)/i.test(p)]];
 function fmt(s){if(s<1)return'instantly';if(s>31557600*1e9)return'billions of years';for(const[n,v]of[['years',31557600],['days',86400],['hours',3600],['minutes',60],['seconds',1]])if(s>=v)return Math.round(s/v).toLocaleString()+' '+n;return'instantly'}
 function cp(){const p=$('#pw').value;let pool=0;if(/[a-z]/.test(p))pool+=26;if(/[A-Z]/.test(p))pool+=26;if(/\d/.test(p))pool+=10;if(/[^A-Za-z0-9]/.test(p))pool+=32;
-let sec=p?Math.pow(pool||1,p.length)/1e10/2:0;if(p&&!R[5][1](p))sec=0;
-const bits=p?Math.log2(Math.pow(pool||1,p.length)):0,lv=!p?0:sec<1?1:sec<86400?2:sec<31557600?3:sec<31557600*1e4?4:5;
+const bits=p?p.length*Math.log2(pool||1):0;
+let sec=p?Math.pow(2,Math.min(bits,1000))/1e10/2:0;if(p&&!R[5][1](p))sec=0;
+const lv=!p?0:sec<1?1:sec<86400?2:sec<31557600?3:sec<31557600*1e4?4:5;
 const col=['#141b23','#ff2e4d','#ff7a2e','#ffb020','#9dff2b','#2bff88'][lv];
 document.querySelectorAll('#mt i').forEach((e,i)=>e.style.background=i<lv?col:'#141b23');
 $('#ctime').textContent=p?fmt(sec):'-';$('#ctime').style.color=col;
